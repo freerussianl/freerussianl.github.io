@@ -320,6 +320,15 @@
           <img src="/images/download.svg" alt="download" />
         </a>
       </div>
+      <div class="financial-statement-wrapper">
+        <a 
+          href="/docs/Stichting Free Russia - Jaarstukken 2024.pdf"
+          class="financial-statement"
+        >
+          Financial statement 2024
+          <img src="/images/download.svg" alt="download" />
+        </a>
+      </div>
       <form
         action="https://www.paypal.com/donate"
         method="post"
