@@ -481,9 +481,6 @@
         </a>
       </div>
       <div class="link">
-        <img src="./images/logos/logo5.png" alt="ruslgbtiq logo" />
-      </div>
-      <div class="link">
         <a href="https://lgbtworldbeside.org/">
           <img src="./images/logos/logo4.png" alt="lgbtworldbeside logo" />
         </a>
@@ -559,9 +556,6 @@
           />
         </a>
       </div>
-      <div class="link">
-        <img src="./images/logos/logo16.png" alt="vol logo" />
-      </div>
 
       <div class="link">
         <a href="https://linktr.ee/fem_antiwar_resistance">
@@ -569,11 +563,6 @@
       </a>
       </div>
 
-      <div class="link">
-    <a href="https://avtozak.info/">
-      <img src="./images/logos/logo18.png" alt="vol logo" />
-    </a>
-    </div>
     <br />
   </div>
 </main>
